@@ -1,7 +1,7 @@
 {
   "name": "maitrix-mint-stake-bot",
   "version": "1.0.0",
-  "description": "Bot mint và stake token trên Maitrix chain",
+  "description": "Bot mint and stake token trên Maitrix chain",
   "main": "index.js",
   "scripts": {
     "start": "node index.js"
