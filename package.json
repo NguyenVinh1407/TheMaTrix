@@ -1,0 +1,21 @@
+{
+  "name": "maitrix-mint-stake-bot",
+  "version": "1.0.0",
+  "description": "Bot mint và stake token trên Maitrix chain",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "axios": "^1.9.0",
+    "chalk": "^4.1.2",
+    "colors": "^1.4.0",
+    "dotenv": "^16.5.0",
+    "ethers": "^5.8.0",
+    "https-proxy-agent": "^7.0.6",
+    "node-fetch": "^2.7.0",
+    "ora": "^5.4.1"
+  },
+  "author": "Vinh Đẹp Trai",
+  "license": "MIT"
+}
